@@ -44,3 +44,10 @@ As imagens do projeto estão na pasta `images/` e demonstram:
 3. Aprovação de comando perigoso (*Dangerous Command*) no Hermes durante a validação.
 4. Código corrigido com consulta parametrizada (`?`) e recomendação de Argon2id/bcrypt/PBKDF2.
 5. Agente conduzindo análise com perguntas de contexto antes de sugerir comandos (ex.: servidor Ubuntu de laboratório).
+
+## 🧪 Evidências da Conversa com o Agente
+
+- **Teste 1 — Pergunta de contexto antes de comandos:** ao pedir avaliação de um servidor Ubuntu de laboratório, o agente explicou o conceito (falso positivo/negativo e tríade CID) e perguntou quais serviços estavam expostos antes de sugerir qualquer verificação.
+  - Evidência: `images/hermes-pergunta-contexto.png`
+- **Teste 2 — Plano defensivo e validação de mitigação:** após informar o contexto (VM isolada, portas 22 e 80, app Python/SQLite corrigido), o agente seguiu a skill `security-testing` com critérios de validação, severidade e riscos residuais.
+  - Evidência: `images/hermes-plano-defensivo.png`
